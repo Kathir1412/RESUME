@@ -3,105 +3,68 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>R. Kathiravan - Full-Stack .NET Developer</title>
+<title>R. Kathiravan - .NET Developer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* =========================================================
-   A4 PAGE & RESET
-========================================================= */
-@page {
-    size: A4 portrait;
-    margin: 0;
-}
+@page { size: A4 portrait; margin: 0; }
 
-* {
-    box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 html, body {
     margin: 0;
     padding: 0;
     background: #eef1f5;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
     color: #1f2937;
     -webkit-font-smoothing: antialiased;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
 }
 
-/* =========================================================
-   RESUME CONTAINER (Exact A4 Dimensions)
-========================================================= */
 .resume {
     width: 210mm;
     min-height: 297mm;
     margin: 20px auto;
     padding: 11mm 13mm 10mm;
-    background: #ffffff;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+    background: #fff;
+    box-shadow: 0 4px 20px rgba(0,0,0,.08);
 }
 
-/* =========================================================
-   HEADER
-========================================================= */
-.header {
-    text-align: center;
-    padding-bottom: 2px;
-}
-
+.header { text-align: center; }
 .name {
     margin: 0;
     font-size: 26px;
     line-height: 1.1;
     font-weight: 800;
-    letter-spacing: -0.5px;
+    letter-spacing: -.5px;
     color: #0f172a;
 }
-
 .title {
     margin-top: 4px;
     font-size: 12.5px;
     line-height: 1.2;
     font-weight: 700;
-    letter-spacing: 0.8px;
+    letter-spacing: .8px;
     color: #1d4ed8;
     text-transform: uppercase;
 }
-
 .contact {
     margin-top: 6px;
     font-size: 9.8px;
     line-height: 1.5;
     color: #4b5563;
+    overflow-wrap: anywhere;
 }
-
-.contact a {
+.contact a, .project a {
     color: #1d4ed8;
     text-decoration: none;
     font-weight: 500;
 }
+.divider { border-bottom: 1.5px solid #0f172a; margin: 8px 0 10px; }
 
-.contact a:hover {
-    text-decoration: underline;
-}
-
-.divider {
-    border-bottom: 1.5px solid #0f172a;
-    margin: 8px 0 10px;
-}
-
-/* =========================================================
-   SECTION HEADINGS
-========================================================= */
-.section {
-    margin-bottom: 9px;
-}
-
+.section { margin-bottom: 9px; break-inside: avoid; }
 .section-title {
     margin: 0 0 6px;
     padding-bottom: 3px;
@@ -110,75 +73,48 @@ html, body {
     line-height: 1.2;
     font-weight: 800;
     text-transform: uppercase;
-    letter-spacing: 0.6px;
+    letter-spacing: .6px;
     color: #0f172a;
 }
-
-/* =========================================================
-   SUMMARY
-========================================================= */
 .summary {
     font-size: 10px;
     line-height: 1.5;
     color: #334155;
-    text-align: justify;
+    text-align: left;
 }
+.summary strong, li strong { color: #0f172a; }
 
-.summary strong {
-    color: #0f172a;
-}
-
-/* =========================================================
-   WORK EXPERIENCE
-========================================================= */
-.job {
-    margin-bottom: 6px;
-}
-
-.job-top {
+.job { margin-bottom: 6px; }
+.job-top, .degree-row {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
+    gap: 8px;
 }
-
-.job-role {
+.job-role, .degree {
     font-size: 11px;
     font-weight: 700;
     color: #0f172a;
 }
-
-.job-date {
+.job-date, .edu-date {
     font-size: 9.6px;
     font-weight: 600;
     color: #64748b;
     white-space: nowrap;
 }
-
 .company {
-    margin-top: 1px;
-    margin-bottom: 4px;
+    margin: 1px 0 4px;
     font-size: 10px;
     font-weight: 600;
     color: #1d4ed8;
 }
-
-ul {
-    margin: 3px 0 0 16px;
-    padding: 0;
-}
-
+ul { margin: 3px 0 0 16px; padding: 0; }
 li {
     margin-bottom: 2.5px;
     font-size: 9.8px;
     line-height: 1.42;
     color: #334155;
 }
-
-li strong {
-    color: #0f172a;
-}
-
-/* DOMAIN EXPERIENCE CARD */
 .domain-experience {
     margin-top: 6px;
     padding: 6px 10px;
@@ -186,101 +122,22 @@ li strong {
     background: #f8fafc;
     border-radius: 0 4px 4px 0;
 }
-
 .domain-title {
     margin-bottom: 3px;
     font-size: 9.8px;
     font-weight: 700;
     color: #0f172a;
 }
+.domain-list { margin: 0; padding-left: 14px; }
+.domain-list li { margin-bottom: 1.5px; font-size: 9.4px; line-height: 1.35; }
 
-.domain-list {
-    margin: 0;
-    padding-left: 14px;
-}
+.skills { font-size: 9.8px; line-height: 1.48; }
+.skill-row { margin-bottom: 2.5px; color: #334155; }
+.skill-name { font-weight: 700; color: #0f172a; }
 
-.domain-list li {
-    margin-bottom: 1.5px;
-    font-size: 9.4px;
-    line-height: 1.35;
-    color: #334155;
-}
-
-/* =========================================================
-   EDUCATION
-========================================================= */
-.education {
-    margin-bottom: 2px;
-}
-
-.degree-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-}
-
-.degree {
-    font-size: 10.5px;
-    font-weight: 700;
-    color: #0f172a;
-}
-
-.edu-date {
-    font-size: 9.6px;
-    font-weight: 600;
-    color: #64748b;
-}
-
-.college {
-    margin-top: 1px;
-    font-size: 9.8px;
-    color: #475569;
-}
-
-/* =========================================================
-   SKILLS
-========================================================= */
-.skills {
-    font-size: 9.8px;
-    line-height: 1.48;
-}
-
-.skill-row {
-    margin-bottom: 2.5px;
-    color: #334155;
-}
-
-.skill-name {
-    font-weight: 700;
-    color: #0f172a;
-}
-
-/* =========================================================
-   PROJECTS
-========================================================= */
-.projects-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-}
-
-.project {
-    margin-bottom: 0px;
-}
-
-.project-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-}
-
-.project-name {
-    font-size: 10.5px;
-    line-height: 1.25;
-    font-weight: 700;
-    color: #0f172a;
-}
-
+.projects-grid { display: flex; flex-direction: column; gap: 6px; }
+.project { break-inside: avoid; }
+.project-name { font-size: 10.5px; line-height: 1.25; font-weight: 700; color: #0f172a; }
 .project-tech {
     margin: 1.5px 0 3px;
     font-size: 9.2px;
@@ -288,49 +145,14 @@ li strong {
     font-weight: 600;
     color: #1d4ed8;
 }
+.project li { font-size: 9.6px; line-height: 1.38; margin-bottom: 1.5px; }
+.education { margin-bottom: 2px; }
+.college { margin-top: 1px; font-size: 9.8px; color: #475569; }
+.languages { font-size: 9.8px; line-height: 1.4; color: #334155; }
+.languages strong { color: #0f172a; }
 
-.project ul {
-    margin-top: 2px;
-}
-
-.project li {
-    font-size: 9.6px;
-    line-height: 1.38;
-    margin-bottom: 1.5px;
-}
-
-.project a {
-    color: #1d4ed8;
-    text-decoration: none;
-    font-weight: 500;
-}
-
-.project a:hover {
-    text-decoration: underline;
-}
-
-/* =========================================================
-   LANGUAGES
-========================================================= */
-.languages {
-    font-size: 9.8px;
-    line-height: 1.4;
-    color: #334155;
-}
-
-.languages strong {
-    color: #0f172a;
-}
-
-/* =========================================================
-   PRINT CONFIGURATION
-========================================================= */
 @media print {
-    html, body {
-        width: 210mm;
-        background: #ffffff;
-    }
-
+    html, body { width: 210mm; background: #fff; }
     .resume {
         width: 210mm;
         min-height: 297mm;
@@ -338,169 +160,139 @@ li strong {
         padding: 10mm 12mm 9mm;
         box-shadow: none;
     }
+    a { color: inherit; text-decoration: none; }
 }
-
-/* =========================================================
-   RESPONSIVE / MOBILE VIEW
-========================================================= */
 @media screen and (max-width: 800px) {
-    body {
-        background: #ffffff;
-        padding: 10px;
-    }
-
-    .resume {
-        width: 100%;
-        height: auto;
-        min-height: 0;
-        margin: 0;
-        padding: 15px;
-        box-shadow: none;
-        overflow: visible;
-    }
-
-    .name {
-        font-size: 22px;
-    }
-
-    .contact {
-        font-size: 9px;
-    }
-
-    .job-top, .degree-row, .project-top {
-        flex-wrap: wrap;
-        gap: 2px;
-    }
+    body { background: #fff; padding: 10px; }
+    .resume { width: 100%; min-height: 0; margin: 0; padding: 15px; box-shadow: none; }
+    .name { font-size: 22px; }
+    .contact { font-size: 9px; }
+    .job-top, .degree-row { flex-wrap: wrap; gap: 2px; }
 }
 </style>
 </head>
 <body>
+<main class="resume">
 
-<div class="resume">
+<header class="header">
+    <h1 class="name">R. KATHIRAVAN</h1>
+    <div class="title">.NET DEVELOPER</div>
+    <div class="contact">
+        Thoothukudi, Tamil Nadu, India | Open to Chennai | +91 9940874751 |
+        <a href="mailto:kathir122002@gmail.com">kathir122002@gmail.com</a><br>
+        <a href="https://www.linkedin.com/in/r-kathiravan-824836325">linkedin.com/in/r-kathiravan-824836325</a>
+        &nbsp;|&nbsp;
+        <a href="https://github.com/Kathir1412">github.com/Kathir1412</a>
+    </div>
+    <div class="divider"></div>
+</header>
 
-    <!-- HEADER -->
-    <header class="header">
-        <h1 class="name">R. KATHIRAVAN</h1>
-        <div class="title">FULL-STACK .NET DEVELOPER</div>
-        <div class="contact">
-            Thoothukudi, Tamil Nadu, India &nbsp;|&nbsp; +91 9940874751 &nbsp;|&nbsp; <a href="mailto:kathir122002@gmail.com">kathir122002@gmail.com</a><br>
-            <a href="https://www.linkedin.com/in/r-kathiravan-824836325" target="_blank">linkedin.com/in/r-kathiravan-824836325</a>
-            &nbsp;|&nbsp;
-            <a href="https://github.com/Kathir1412" target="_blank">github.com/Kathir1412</a>
+<section class="section">
+    <h2 class="section-title">Professional Summary</h2>
+    <div class="summary">
+        .NET Developer with <strong>1.5+ years of hands-on experience</strong> developing, customizing and supporting business applications.
+        Experienced in <strong>C#, .NET Framework, Windows Forms, ASP.NET Core, ASP.NET Core Web API, ASP.NET MVC,
+        Entity Framework Core and SQL Server</strong>. Worked on ERP solutions across <strong>Hospital, Transport and
+        Supermarket Management</strong> domains, covering Sales, Purchase, Inventory and Finance workflows. Skilled in
+        SQL Server development, Crystal Reports, debugging, production support and client implementation. Also experienced
+        in developing full-stack applications using Angular and modern web technologies.
+    </div>
+</section>
+
+<section class="section">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills">
+        <div class="skill-row"><span class="skill-name">Programming Languages:</span> C#, SQL, TypeScript, JavaScript</div>
+        <div class="skill-row"><span class="skill-name">.NET Technologies:</span> .NET Framework, Windows Forms, ASP.NET Core, ASP.NET Core Web API, ASP.NET MVC, Entity Framework Core, ASP.NET Identity</div>
+        <div class="skill-row"><span class="skill-name">Database:</span> Microsoft SQL Server, Stored Procedures, Views, Triggers, Query Optimization</div>
+        <div class="skill-row"><span class="skill-name">Reporting:</span> Crystal Reports, Excel Report Generation</div>
+        <div class="skill-row"><span class="skill-name">Frontend &amp; Web:</span> Angular 18, HTML5, CSS3, Bootstrap 5, Node.js, Express.js</div>
+        <div class="skill-row"><span class="skill-name">Architecture &amp; Concepts:</span> Clean Architecture, Repository Pattern, Unit of Work, Dependency Injection, REST APIs, Role-Based Authentication, TCP/IP</div>
+        <div class="skill-row"><span class="skill-name">Tools:</span> Visual Studio, VS Code, SQL Server Management Studio (SSMS), Git, GitHub</div>
+    </div>
+</section>
+
+<section class="section">
+    <h2 class="section-title">Work Experience</h2>
+    <div class="job">
+        <div class="job-top">
+            <div class="job-role">.NET Developer</div>
+            <div class="job-date">June 2025 – Present</div>
         </div>
-        <div class="divider"></div>
-    </header>
+        <div class="company">Logic Technologies | Thoothukudi, India</div>
+        <ul>
+            <li>Develop and customize enterprise ERP applications using <strong>C#, ASP.NET Core MVC, Entity Framework Core</strong> and <strong>SQL Server</strong> across Inventory, Sales, Purchase and Finance modules.</li>
+            <li>Work with SQL Server database objects, including <strong>Stored Procedures, Views and Triggers</strong>, to support business transactions and reporting requirements.</li>
+            <li>Implement client-specific business logic and customize ERP workflows based on operational requirements.</li>
+            <li>Analyze and optimize SQL queries used in business transactions, reports and day-to-day database operations.</li>
+            <li>Diagnose and resolve production issues through application debugging, SQL validation and root-cause analysis.</li>
+            <li>Develop and customize <strong>Crystal Reports</strong> and support report verification, client implementation and technical support.</li>
+            <li>Provide on-site and remote support for ERP implementations across Hospital, Transport and Supermarket Management domains.</li>
+        </ul>
 
-    <!-- SUMMARY -->
-    <section class="section">
-        <h2 class="section-title">Summary</h2>
-        <div class="summary">
-            Full-Stack .NET Developer with <strong>1.5+ years of hands-on experience</strong> building and customizing enterprise ERP applications using <strong>C#, ASP.NET Core, ASP.NET Core Web API, ASP.NET MVC, Entity Framework Core, Angular 18 and SQL Server</strong>. Proven experience across 3 business domains — <strong>Hospital, Transport and Supermarket Management</strong> — covering Inventory, Sales, Purchase and Finance modules, SQL optimization, database design, production support, Crystal Reports and end-to-end client implementation.
-        </div>
-    </section>
-
-    <!-- TECHNICAL SKILLS -->
-    <section class="section">
-        <h2 class="section-title">Technical Skills</h2>
-        <div class="skills">
-            <div class="skill-row"><span class="skill-name">Languages:</span> C#, SQL, TypeScript, JavaScript, HTML5, CSS3</div>
-            <div class="skill-row"><span class="skill-name">Backend &amp; .NET:</span> ASP.NET Core, ASP.NET Core Web API, ASP.NET MVC, Entity Framework Core, ASP.NET Identity, REST API, Node.js, Express.js</div>
-            <div class="skill-row"><span class="skill-name">Frontend:</span> Angular 18, Bootstrap 5, HTML5, CSS3</div>
-            <div class="skill-row"><span class="skill-name">Database:</span> SQL Server, Stored Procedures, Views, Triggers, Query Optimization</div>
-            <div class="skill-row"><span class="skill-name">Architecture &amp; Concepts:</span> Clean Architecture, Repository Pattern, Unit of Work, Dependency Injection, Role-Based Authentication, TCP/IP</div>
-            <div class="skill-row"><span class="skill-name">Reporting &amp; Tools:</span> Crystal Reports, Visual Studio, VS Code, SSMS, Git, GitHub</div>
-        </div>
-    </section>
-
-    <!-- WORK EXPERIENCE -->
-    <section class="section">
-        <h2 class="section-title">Work Experience</h2>
-        <div class="job">
-            <div class="job-top">
-                <div class="job-role">.NET Developer</div>
-                <div class="job-date">June 2025 – Present</div>
-            </div>
-            <div class="company">Logic Technologies | Thoothukudi, India</div>
-            <ul>
-                <li>Engineered and customized enterprise ERP applications using <strong>C#, ASP.NET Core MVC, Entity Framework Core</strong> and <strong>SQL Server</strong> across <strong>Inventory, Sales, Purchase and Finance</strong> modules.</li>
-                <li>Designed and maintained relational SQL Server schemas, <strong>Stored Procedures, Views and Triggers</strong> to support core business transactions and automated reporting.</li>
-                <li>Implemented client-specific business logic and customized ERP workflows end-to-end based on operational requirements.</li>
-                <li>Tuned and optimized complex SQL queries for high-performance transactions, reports and day-to-day database operations.</li>
-                <li>Diagnosed and resolved production issues by performing root-cause debugging and deploying reliable fixes.</li>
-                <li>Built customized <strong>Crystal Reports</strong> and delivered on-site/remote client implementation and technical support.</li>
+        <div class="domain-experience">
+            <div class="domain-title">Business Domain Experience</div>
+            <ul class="domain-list">
+                <li><strong>Hospital Management:</strong> Enterprise application development, hospital workflows, billing and customization.</li>
+                <li><strong>Transport Management:</strong> ERP application development and operational workflow customization.</li>
+                <li><strong>Supermarket Management:</strong> ERP application development for Inventory, Sales and Purchase workflows.</li>
             </ul>
-
-            <!-- BUSINESS DOMAINS -->
-            <div class="domain-experience">
-                <div class="domain-title">Business Domain Experience (3 Enterprise Domains)</div>
-                <ul class="domain-list">
-                    <li><strong>Hospital Management</strong> — Enterprise application development, clinical/billing workflows and customization.</li>
-                    <li><strong>Transport Management</strong> — ERP application development and operational workflow customization.</li>
-                    <li><strong>Supermarket Management</strong> — ERP application development for inventory, sales and purchase workflows.</li>
-                </ul>
-            </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- PROJECTS -->
-    <section class="section">
-        <h2 class="section-title">Projects</h2>
-        <div class="projects-grid">
-            <!-- PROJECT 1 -->
-            <div class="project">
-                <div class="project-name">Church ERP &amp; Parish Management System</div>
-                <div class="project-tech">Angular 18 | ASP.NET Core 9 Web API | C# | Entity Framework Core | SQL Server | TypeScript | Clean Architecture</div>
-                <ul>
-                    <li>Architected and built a full-stack ERP system for parish administration, billing, financial tracking and dues management using <strong>Clean Architecture</strong>.</li>
-                    <li>Implemented automated demand calculations, branded receipt generation, account synchronization and family management workflows.</li>
-                    <li>Designed and exposed RESTful APIs using ASP.NET Core 9 Web API and integrated them with a responsive Angular 18 frontend.</li>
-                    <li>GitHub: <a href="https://github.com/Kathir1412/-church-erp-management-system" target="_blank">github.com/Kathir1412/-church-erp-management-system</a></li>
-                </ul>
-            </div>
+<section class="section">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+        <article class="project">
+            <div class="project-name">Church ERP &amp; Parish Management System</div>
+            <div class="project-tech">Angular 18 | ASP.NET Core 9 Web API | C# | Entity Framework Core | SQL Server | TypeScript | Clean Architecture</div>
+            <ul>
+                <li>Built a full-stack ERP system for parish administration, billing, financial tracking and dues management using <strong>Clean Architecture</strong>.</li>
+                <li>Implemented demand calculations, branded receipt generation, account synchronization and family management workflows.</li>
+                <li>Developed RESTful APIs using ASP.NET Core 9 Web API and integrated them with a responsive Angular 18 frontend.</li>
+                <li>GitHub: <a href="https://github.com/Kathir1412/-church-erp-management-system">github.com/Kathir1412/-church-erp-management-system</a></li>
+            </ul>
+        </article>
 
-            <!-- PROJECT 2 -->
-            <div class="project">
-                <div class="project-name">AMS Home Care Attendance Management System</div>
-                <div class="project-tech">ASP.NET Core MVC | C# | Entity Framework Core | SQL Server | Bootstrap 5 | ASP.NET Identity</div>
-                <ul>
-                    <li>Developed Employee, Shift, Attendance and Leave management modules secured with role-based authentication via <strong>ASP.NET Identity</strong>.</li>
-                    <li>Applied <strong>Repository Pattern</strong> and <strong>Unit of Work</strong> architecture to ensure clean separation of concerns and maintainability.</li>
-                </ul>
-            </div>
+        <article class="project">
+            <div class="project-name">AMS Home Care Attendance Management System</div>
+            <div class="project-tech">ASP.NET Core MVC | C# | Entity Framework Core | SQL Server | Bootstrap 5 | ASP.NET Identity</div>
+            <ul>
+                <li>Developed Employee, Shift, Attendance and Leave management modules secured with role-based authentication using <strong>ASP.NET Identity</strong>.</li>
+                <li>Applied <strong>Repository Pattern</strong> and <strong>Unit of Work</strong> to support separation of concerns and maintainability.</li>
+            </ul>
+        </article>
 
-            <!-- PROJECT 3 -->
-            <div class="project">
-                <div class="project-name">eSSL Biometric Live Attendance Tracker &amp; IoT Dashboard</div>
-                <div class="project-tech">Node.js | Express.js | node-zklib | TCP/IP | eSSL ADMS Push | HTML5 | JavaScript | CSS3</div>
-                <ul>
-                    <li>Built a real-time employee attendance monitoring dashboard integrated with biometric hardware via <strong>eSSL ADMS Push</strong> and TCP/IP.</li>
-                    <li>Implemented automated First IN / Last OUT tracking, work-hour calculation and late-arrival monitoring.</li>
-                </ul>
-            </div>
+        <article class="project">
+            <div class="project-name">eSSL Biometric Live Attendance Tracker &amp; IoT Dashboard</div>
+            <div class="project-tech">Node.js | Express.js | node-zklib | TCP/IP | eSSL ADMS Push | HTML5 | JavaScript | CSS3</div>
+            <ul>
+                <li>Built a real-time employee attendance dashboard integrated with biometric hardware through eSSL ADMS Push and TCP/IP.</li>
+                <li>Implemented First IN / Last OUT tracking, work-hour calculation and late-arrival monitoring.</li>
+            </ul>
+        </article>
+    </div>
+</section>
+
+<section class="section">
+    <h2 class="section-title">Education</h2>
+    <div class="education">
+        <div class="degree-row">
+            <div class="degree">B.Sc. Mathematics</div>
+            <div class="edu-date">2020 – 2023</div>
         </div>
-    </section>
+        <div class="college">Aditanar College of Arts and Science</div>
+    </div>
+</section>
 
-    <!-- EDUCATION -->
-    <section class="section">
-        <h2 class="section-title">Education</h2>
-        <div class="education">
-            <div class="degree-row">
-                <div class="degree">B.Sc. Mathematics</div>
-                <div class="edu-date">2020 – 2023</div>
-            </div>
-            <div class="college">Aditanar College of Arts and Science</div>
-        </div>
-    </section>
+<section class="section" style="margin-bottom:0;">
+    <h2 class="section-title">Languages</h2>
+    <div class="languages">
+        <strong>Tamil</strong> — Native &nbsp;&nbsp;|&nbsp;&nbsp; <strong>English</strong> — Professional Working Proficiency
+    </div>
+</section>
 
-    <!-- LANGUAGES -->
-    <section class="section" style="margin-bottom: 0;">
-        <h2 class="section-title">Languages</h2>
-        <div class="languages">
-            <strong>Tamil</strong> — Native &nbsp;&nbsp;|&nbsp;&nbsp; <strong>English</strong> — Professional Working Proficiency
-        </div>
-    </section>
-
-</div>
-
+</main>
 </body>
 </html>
